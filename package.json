@@ -1,0 +1,33 @@
+{
+  "name": "task-master-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@types/node": "^24.9.1",
+    "archiver": "^7.0.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "express-validator": "^7.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "jspdf": "^3.0.3",
+    "jwt-simple": "^0.5.6",
+    "multer": "^2.0.2",
+    "mysql2": "^3.16.0",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.11",
+    "socket.io-client": "^4.8.1",
+    "ts-node": "^10.9.2",
+    "twilio": "^5.10.4",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/multer": "^2.0.0"
+  }
+}
